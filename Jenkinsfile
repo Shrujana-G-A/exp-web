@@ -10,11 +10,11 @@ pipeline {
         }
 
         stage('Build & Execute Script') {
-            steps {
-                echo 'Running app.py...'
-                bat 'python app.py'
-            }
-        }
+    steps {
+        echo 'Running app.py...'
+        bat '"C:\\Program Files\\Python314\\python.exe" app.py'
+    }
+}
 
         stage('Code Stability Check') {
             steps {
